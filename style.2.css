@@ -1,0 +1,45 @@
+* {
+  margin: 0px;
+}
+
+.bloco1 {
+  background-color: rgb(230, 230, 6);
+  height: 100px;
+  width: 100px;
+  font-size: 40px;
+  border-radius: 16px;
+  display: grid;
+  place-items: center;
+}
+
+.bloco2 {
+  background-color: rgb(2, 76, 237);
+  height: 100px;
+  width: 100px;
+  font-size: 40px;
+  border-radius: 16px;
+  display: grid;
+  place-items: center;
+}
+.bloco3 {
+  background-color: rgb(241, 2, 2);
+  height: 100px;
+  width: 100px;
+  font-size: 40px;
+  border-radius: 16px;
+  display: grid;
+  place-items: center;
+}
+body {
+  background-color: rgb(142, 226, 114);
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(134, 152, 225);
+  column-gap: 30px;
+  height: 500px;
+  padding: 20px;
+}
